@@ -1,0 +1,229 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Fatima Zahra — AI Visual Creator</title>
+<meta name="description" content="AI-made ads, product films and off-plan real-estate films. Portfolio of Fatima Zahra, AI visual creator.">
+<meta property="og:title" content="Fatima Zahra — AI Visual Creator">
+<meta property="og:description" content="Ads, product films and off-plan real-estate films made with generative AI.">
+<meta property="og:image" content="media/og.jpg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,300;0,9..144,500;1,9..144,300&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#0d0c0b;--card:#171513;--line:#2a2622;--ink:#f3eee6;--mute:#a59d92;--gold:#d8b878}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{background:var(--bg);color:var(--ink);font-family:Inter,system-ui,sans-serif;font-weight:300;line-height:1.55;-webkit-font-smoothing:antialiased}
+a{color:inherit}
+.wrap{max-width:1180px;margin:0 auto;padding:0 22px}
+.serif{font-family:Fraunces,Georgia,serif;font-weight:300}
+.kicker{font-size:12px;letter-spacing:.28em;text-transform:uppercase;color:var(--gold)}
+nav{position:sticky;top:0;z-index:20;background:rgba(13,12,11,.82);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+nav .wrap{display:flex;align-items:center;justify-content:space-between;height:60px}
+nav b{font-family:Fraunces,serif;font-weight:500;font-size:19px;letter-spacing:.02em}
+nav .links a{font-size:14px;color:var(--mute);text-decoration:none;margin-left:22px}
+nav .links a:hover{color:var(--ink)}
+.btn{display:inline-block;padding:13px 24px;border-radius:40px;font-size:14px;font-weight:500;text-decoration:none;border:1px solid var(--ink)}
+.btn.fill{background:var(--ink);color:var(--bg)}
+.btn+.btn{margin-left:10px}
+/* hero */
+.hero{display:grid;grid-template-columns:1.1fr .9fr;gap:44px;align-items:center;padding:70px 22px 60px}
+.hero h1{font-size:clamp(40px,6vw,74px);line-height:1.02;margin:16px 0 20px}
+.hero h1 i{color:var(--gold)}
+.hero p{color:var(--mute);font-size:18px;max-width:520px;margin-bottom:30px}
+.stats{display:flex;gap:34px;margin-top:38px}
+.stats div{font-size:13px;color:var(--mute)}
+.stats b{display:block;font-family:Fraunces,serif;font-weight:300;font-size:34px;color:var(--ink)}
+.reel{position:relative;aspect-ratio:9/16;max-height:640px;margin-left:auto;border-radius:18px;overflow:hidden;border:1px solid var(--line);background:#000}
+.reel video{width:100%;height:100%;object-fit:cover;display:block}
+.reel span{position:absolute;left:14px;bottom:14px;font-size:12px;background:rgba(0,0,0,.55);padding:6px 11px;border-radius:20px}
+/* sections */
+section{padding:70px 0;border-top:1px solid var(--line)}
+h2{font-family:Fraunces,serif;font-weight:300;font-size:clamp(32px,4.4vw,50px);line-height:1.08;margin:12px 0 14px}
+.lead{color:var(--mute);max-width:640px;font-size:17px}
+.filters{display:flex;flex-wrap:wrap;gap:8px;margin:30px 0 26px}
+.filters button{background:none;border:1px solid var(--line);color:var(--mute);padding:9px 16px;border-radius:30px;font:inherit;font-size:14px;cursor:pointer}
+.filters button.on{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+.grid{display:grid;grid-template-columns:repeat(4,1fr);gap:14px}
+.card{position:relative;border-radius:14px;overflow:hidden;background:var(--card);cursor:pointer;aspect-ratio:9/16;border:1px solid var(--line)}
+.card video,.card img{width:100%;height:100%;object-fit:cover;display:block;transition:transform .6s}
+.card:hover video{transform:scale(1.03)}
+.card .meta{position:absolute;inset:auto 0 0 0;padding:40px 14px 13px;background:linear-gradient(transparent,rgba(0,0,0,.85))}
+.card .meta b{display:block;font-weight:500;font-size:14px;line-height:1.3}
+.card .meta small{font-size:11px;letter-spacing:.12em;text-transform:uppercase;color:var(--gold)}
+.card .dur{position:absolute;top:10px;right:10px;font-size:11px;background:rgba(0,0,0,.6);padding:4px 8px;border-radius:12px}
+.card.wide{grid-column:span 2;aspect-ratio:16/9}
+.hide{display:none}
+/* process */
+.steps{display:grid;grid-template-columns:repeat(4,1fr);gap:14px;margin-top:34px}
+.step{background:var(--card);border:1px solid var(--line);border-radius:14px;overflow:hidden}
+.step img,.step video{width:100%;aspect-ratio:4/5;object-fit:cover;display:block;background:#000}
+.step div{padding:16px}
+.step b{display:block;font-weight:500;margin-bottom:4px}
+.step b em{font-style:normal;color:var(--gold);margin-right:6px}
+.step p{font-size:14px;color:var(--mute)}
+/* services */
+.cols{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin-top:30px}
+.col{border:1px solid var(--line);border-radius:14px;padding:22px}
+.col b{display:block;font-family:Fraunces,serif;font-weight:400;font-size:21px;margin-bottom:8px}
+.col p{color:var(--mute);font-size:15px}
+.tools{margin-top:26px;color:var(--mute);font-size:14px}
+.tools span{display:inline-block;border:1px solid var(--line);border-radius:20px;padding:6px 12px;margin:4px 6px 0 0;color:var(--ink)}
+/* contact */
+.contact{text-align:center}
+.contact h2{max-width:760px;margin:12px auto 16px}
+.contact .lead{margin:0 auto 30px}
+footer{border-top:1px solid var(--line);padding:26px 0 40px;font-size:12px;color:var(--mute);text-align:center}
+/* lightbox */
+#lb{position:fixed;inset:0;background:rgba(0,0,0,.94);z-index:50;display:none;align-items:center;justify-content:center;flex-direction:column}
+#lb.on{display:flex}
+#lb video,#lb .lbi{max-width:94vw;max-height:80vh;border-radius:10px;background:#000}
+#lb .lbi{display:none;object-fit:contain}
+#lb .cap{margin-top:14px;text-align:center;max-width:600px;padding:0 20px}
+#lb .cap b{font-weight:500}
+#lb .cap p{color:var(--mute);font-size:14px}
+#lb button{position:absolute;background:none;border:none;color:#fff;font-size:34px;cursor:pointer;padding:16px;opacity:.8}
+#lb .x{top:6px;right:10px}
+#lb .pv{left:6px;top:50%;transform:translateY(-50%)}
+#lb .nx{right:6px;top:50%;transform:translateY(-50%)}
+@media (max-width:900px){
+ .hero{grid-template-columns:1fr;padding:40px 22px}
+ .reel{margin:0 auto;max-height:520px;width:100%;max-width:300px}
+ .grid{grid-template-columns:repeat(2,1fr);gap:10px}
+ .card.wide{grid-column:span 2}
+ .steps{grid-template-columns:repeat(2,1fr)}
+ .cols{grid-template-columns:1fr}
+ nav .links a:not(.c){display:none}
+ .stats{gap:22px}
+}
+</style>
+</head>
+<body>
+
+<nav><div class="wrap"><b>Fatima Zahra</b><div class="links"><a href="#work">Work</a><a href="#process">Process</a><a href="#services">Services</a><a class="c" href="#contact">Contact</a></div></div></nav>
+
+<header class="wrap hero">
+ <div>
+  <div class="kicker">AI Visual Creator · Remote</div>
+  <h1 class="serif">Ads and films that look <i>shot</i> — made with AI.</h1>
+  <p>I direct and produce product ads, fashion films, food spots and off-plan real-estate films with generative AI: one consistent world from the first frame to the last, edited, scored and ready to post.</p>
+  <a class="btn fill" href="#work">See the work</a><a class="btn" href="#contact">Work with me</a>
+  <div class="stats"><div><b>30</b>films</div><div><b>45</b>photos</div><div><b>4</b>industries</div><div><b>48 h</b>first preview</div></div>
+ </div>
+ <div class="reel"><video src="media/immo-off-plan.mp4" poster="media/immo-off-plan.webp" autoplay muted loop playsinline></video><span>▶ AZURA Residence · off-plan film</span></div>
+</header>
+
+<section id="work"><div class="wrap">
+ <div class="kicker">Selected work</div>
+ <h2>Portfolio</h2>
+ <p class="lead">Every person, building, dish and brand here is a fictional demo created with AI. Tap any film to watch it with sound.</p>
+ <div class="filters" id="filters"></div>
+ <div class="grid" id="grid"></div>
+</div></section>
+
+<section id="process"><div class="wrap">
+ <div class="kicker">Case study · AZURA Residence</div>
+ <h2>From a brief to a 55-second film</h2>
+ <p class="lead">A developer wants to sell apartments before the first stone is laid. Here is how the film was built — the method I use for every project.</p>
+ <div class="steps">
+  <div class="step"><img src="media/azura-1-brief.webp" alt="Client brief" loading="lazy"><div><b><em>01</em>Brief</b><p>What must be shown, the mood, deliverables, deadline and legal line (“artist's impression”).</p></div></div>
+  <div class="step"><img src="media/azura-2-facade.webp" alt="Elevation drawing" loading="lazy"><div><b><em>02</em>Plans</b><p>Elevation and floor plan fix the building: 7 levels, curved balconies, rooftop pool.</p></div></div>
+  <div class="step"><img src="media/azura-3-plan.webp" alt="Floor plan" loading="lazy"><div><b><em>03</em>Keyframes</b><p>20 stills from one locked camera, each checked for floors, balconies and furniture before any video credit is spent.</p></div></div>
+  <div class="step"><video src="media/immo-off-plan.mp4" poster="media/immo-off-plan.webp" muted loop playsinline class="lazy"></video><div><b><em>04</em>Film</b><p>Start + end frame animation so nothing drifts, then edit, titles and original music.</p></div></div>
+ </div>
+</div></section>
+
+<section id="services"><div class="wrap">
+ <div class="kicker">What I do</div>
+ <h2>Services</h2>
+ <div class="cols">
+  <div class="col"><b>Product & fashion ads</b><p>From one product photo to a full campaign: model, location, close-ups, 9:16 and 4:5 cuts.</p></div>
+  <div class="col"><b>Real-estate films</b><p>Off-plan launches: plot to building, model to reality, plan to furnished home, day to night.</p></div>
+  <div class="col"><b>Food & restaurant spots</b><p>Hero dishes, menu visuals and short appetite-driven films for social and delivery apps.</p></div>
+  <div class="col"><b>Art direction & prompting</b><p>Long, precise prompts with reference images so every shot stays consistent and photoreal.</p></div>
+  <div class="col"><b>Editing & motion titles</b><p>Rhythm cuts, transitions, typography, end cards, subtitles — delivered ready to post.</p></div>
+  <div class="col"><b>Music & sound</b><p>Original, royalty-free music and sound design composed for each film.</p></div>
+ </div>
+ <div class="tools">Tools: <span>Higgsfield</span><span>Kling 4.0</span><span>Seedance</span><span>Nano Banana Pro</span><span>FFmpeg</span><span>HTML / JS</span><span>EN · FR · AR</span></div>
+</div></section>
+
+<section id="contact" class="contact"><div class="wrap">
+ <div class="kicker">Available for freelance and full-time roles</div>
+ <h2>Need ads or films that look real — without a shoot?</h2>
+ <p class="lead">Send me your product, project or job description. I reply within 24 hours.</p>
+ <a class="btn fill" href="mailto:magicseedsai@gmail.com?subject=Project%20%2F%20job%20enquiry">magicseedsai@gmail.com</a><a class="btn" href="https://studioia-agency.pages.dev/" target="_blank" rel="noopener">My studio · STUDIO·IA</a>
+</div></section>
+
+<footer>© 2026 Fatima Zahra · All people, places, projects and brands shown are fictional, AI-generated demos.</footer>
+
+<div id="lb"><button class="x" aria-label="Close">×</button><button class="pv" aria-label="Previous">‹</button><button class="nx" aria-label="Next">›</button><video controls playsinline></video><img class="lbi" alt=""><div class="cap"><b></b><p></p></div></div>
+
+<script>
+const W = [
+ ["immo-off-plan","Real estate","AZURA Residence — off-plan film","Empty plot → golden outline → construction → drone fly-in through a balcony → keys."],
+ ["immo-maquette-villas","Real estate","Hillside villas — model to reality","The sales-gallery model comes to life, then a morning at the villa."],
+ ["immo-plan-home","Real estate","From floor plan to home","Lines on concrete → walls → furniture → step inside."],
+ ["immo-today-2027","Real estate","Today / 2027","Wild hillside today, finished villas tomorrow."],
+ ["food-restaurant","Food","Restaurant — from the pass to the table","Same plate kept across kitchen, table and macro shots."],
+ ["food-burger","Food","Burger — real vs clay","One dish, two styles: photoreal stack, then claymation."],
+ ["ad-chameleon","Ad campaigns","Chameleon eyewear — campaign","Concept, casting and product story from one product photo."],
+ ["ad-eyewear","Ad campaigns","Eyewear — product ad","Studio shoot that never happened, cut for Reels."],
+ ["ad-prompt-result","Ad campaigns","Prompt → result","TikTok format showing the prompt beside the final image."],
+ ["ad-eyewear-film","Ad campaigns","Eyewear — the film","Longer brand film for the same eyewear collection."],
+ ["ad-how-it-works","Ad campaigns","How it works — explainer","Screen-recorded explainer: choose, photograph, order, preview, pay."],
+ ["ad-casting","Ad campaigns","Casting — choose your model","Model, location and outfit chosen like a real casting."],
+ ["ad-product","Ad campaigns","Product ad — less than you think","Product photos and films for small brands."],
+ ["ad-colours","Ad campaigns","Every colourway","One product, every colour, no reshoot."],
+ ["ad-usa","Ad campaigns","US launch ad","Cut for the US market: one photo, delivered in 48 hours."],
+ ["ad-before-after","Ad campaigns","Before / after","From one product photo to a campaign (demo products)."],
+ ["ad-podcast","Ad campaigns","Podcast — behind the method","Talking-head explainer with B-roll of the process."],
+ ["ad-studio-launch","Ad campaigns","STUDIO·IA — launch ad","My studio's own launch film with a real phone walkthrough."],
+ ["fx-lunettes-cameleon","Fashion & products","Chameleon sunglasses",""],
+ ["fx-lunettes-coulisses","Fashion & products","The behind-the-scenes that doesn't exist",""],
+ ["fx-karakou-casbah","Fashion & products","Karakou — Casbah rooftops","Traditional Algerian outfit on the rooftops of the Casbah."],
+ ["fx-sac-diva","Fashion & products","Red bag — the street",""],
+ ["fx-sac-lumiere","Fashion & products","Red bag — light",""],
+ ["fx-escarpins-film","Fashion & products","Red pumps — the steps",""],
+ ["fx-rouge-film","Fashion & products","Lipstick — gold",""],
+ ["fx-sport-course","Fashion & products","Sportswear — the run",""],
+ ["fx-fourrure-tour","Fashion & products","Fur jacket — the turn (demo)",""],
+ ["fx-pyjama-rire","Fashion & products","Satin pyjamas — laughter (demo)",""],
+ ["fx-ecouteurs","Fashion & products","Wireless earbuds — product demo",""],
+ ["fx-mannequin-bijoux","Fashion & products","Model & jewellery",""]
+];
+const PH = [["ph-fourrure-face.webp","Womenswear","Fur jacket — studio (demo)"],["ph-fourrure-dos.webp","Womenswear","Fur jacket — back (demo)"],["ph-manteau-fourrure.webp","Womenswear","Long fur coat (demo)"],["ph-fourrure-col.webp","Womenswear","Fur collar — close-up (demo)"],["ph-fourrure-assise.webp","Womenswear","Fur jacket — seated (demo)"],["ph-fourrure-portrait.webp","Womenswear","Fur — portrait (demo)"],["ph-pyjama-tour.webp","Sleepwear","Satin pyjamas — pillow tower (demo)"],["ph-pyjama-oreillers.webp","Sleepwear","Satin pyjamas — backstage (demo)"],["ph-ecouteurs.webp","Products","Wireless earbuds — ad"],["ph-sport-sablettes.webp","Sportswear","Sportswear — jogging"],["ph-sport-tissu.webp","Sportswear","Sportswear — fabric detail"],["ph-sport-baskets.webp","Sportswear","Sportswear — stride"],["ph-sac-rouge-pierre.webp","Accessories","Red bag — still life"],["ph-sac-rouge-rue.webp","Accessories","Red bag — crosswalk"],["ph-escarpins-marches.webp","Accessories","Pumps — four colours"],["ph-escarpins-pas.webp","Accessories","Sage pumps"],["ph-rouge-a-levres.webp","Beauty","Lipstick — shelf"],["ph-creme-tube.webp","Beauty","Cream — green tube"],["ph-look-projecteur.webp","Womenswear","Lookbook — spotlight"],["ph-look-lecture.webp","Womenswear","Lookbook — reading"],["ph-look-metro.webp","Womenswear","Lookbook — metro"],["ph-look-allongee.webp","Womenswear","Lookbook — black & white"],["ph-look-arcades.webp","Womenswear","Lookbook — arcades"],["ph-look-escalier.webp","Womenswear","Lookbook — staircase"],["ph-look-colonnes.webp","Womenswear","Lookbook — columns"],["ph-look-toit.webp","Womenswear","Lookbook — rooftop"],["ph-look-visiere.webp","Womenswear","Lookbook — visor"],["ph-look-mur-bleu.webp","Womenswear","Lookbook — blue wall"],["ph-look-rire.webp","Womenswear","Lookbook — laughter"],["ph-look-cuir.webp","Womenswear","Lookbook — leather"],["ph-look-nuit.webp","Womenswear","Lookbook — night"],["ph-look-pluie.webp","Womenswear","Lookbook — rain"],["ph-look-satin.webp","Womenswear","Lookbook — satin"],["ph-look-dentelle.webp","Womenswear","Lookbook — lace"],["ph-look-patchwork.webp","Womenswear","Lookbook — patchwork"],["ph-homme-costume.webp","Menswear","Menswear — cream suit"],["ph-homme-portrait.webp","Menswear","Menswear — portrait"],["ph-homme-utilitaire.webp","Menswear","Menswear — utility"],["ph-homme-mains.webp","Menswear","Menswear — framing"],["ph-homme-voiture.webp","Menswear","Menswear — vintage car"],["ph-homme-chaise.webp","Menswear","Menswear — colour"],["ph-karakou-velours.webp","Traditional","Embroidered velvet karakou"],["ph-boucles-or-diamants.webp","Jewellery","Gold & diamond earrings"],["ph-pull-maille.webp","E-commerce","Knit sweater — e-commerce"],["ph-shot3-portrait-bijoux.webp","Jewellery","Jewellery portrait — golden light"]];
+PH.forEach(p => W.push([p[0], "Photography", p[2], p[1], 1]));
+const grid = document.getElementById("grid"), fl = document.getElementById("filters");
+const cats = ["All", ...new Set(W.map(w => w[1]))];
+grid.innerHTML = W.map((w, i) => `<div class="card${w[0]==="fx-mannequin-bijoux"?" wide":""}${w[4]?" ph":""}" data-c="${w[1]}" data-i="${i}">
+ ${w[4] ? `<img src="media/${w[0]}" alt="${w[2]}" loading="lazy">` : `<video class="lazy" data-src="media/${w[0]}.mp4" poster="media/${w[0]}.webp" muted loop playsinline preload="none"></video>`}
+ <div class="meta"><small>${w[4] ? w[3] : w[1]}</small><b>${w[2]}</b></div></div>`).join("");
+fl.innerHTML = cats.map((c, i) => `<button class="${i ? "" : "on"}" data-c="${c}">${c} <span style="opacity:.5">${c === "All" ? W.length : W.filter(w => w[1] === c).length}</span></button>`).join("");
+let cur = "All";
+fl.onclick = e => { const b = e.target.closest("button"); if (!b) return; cur = b.dataset.c;
+ fl.querySelectorAll("button").forEach(x => x.classList.toggle("on", x === b));
+ grid.querySelectorAll(".card").forEach(c => c.classList.toggle("hide", cur !== "All" && c.dataset.c !== cur)); };
+// play only what is visible
+const io = new IntersectionObserver(es => es.forEach(e => { const v = e.target;
+ if (e.isIntersecting) { if (v.dataset.src && !v.src) v.src = v.dataset.src; v.play().catch(() => {}); } else v.pause(); }), { rootMargin: "120px" });
+document.querySelectorAll("video.lazy").forEach(v => io.observe(v));
+// lightbox
+const lb = document.getElementById("lb"), lv = lb.querySelector("video");
+let idx = 0;
+const vis = () => [...grid.querySelectorAll(".card:not(.hide)")].map(c => +c.dataset.i);
+function show(i) { idx = i; const w = W[i]; const im = lb.querySelector(".lbi");
+ if (w[4]) { lv.pause(); lv.style.display = "none"; im.style.display = "block"; im.src = "media/" + w[0]; lb.querySelector("b").textContent = w[2]; lb.querySelector(".cap p").textContent = w[3]; return; }
+ im.style.display = "none"; lv.style.display = "block"; lv.src = `media/${w[0]}.mp4`; lv.poster = `media/${w[0]}.webp`; lv.muted = false; lv.play().catch(() => {});
+ lb.querySelector("b").textContent = w[2]; lb.querySelector(".cap p").textContent = w[3]; }
+function step(d) { const v = vis(); const p = v.indexOf(idx); show(v[(p + d + v.length) % v.length]); }
+grid.onclick = e => { const c = e.target.closest(".card"); if (!c) return; lb.classList.add("on"); show(+c.dataset.i); };
+const close = () => { lb.classList.remove("on"); lv.pause(); lv.removeAttribute("src"); lv.load(); };
+lb.querySelector(".x").onclick = close; lb.querySelector(".pv").onclick = () => step(-1); lb.querySelector(".nx").onclick = () => step(1);
+lb.onclick = e => { if (e.target === lb) close(); };
+document.onkeydown = e => { if (!lb.classList.contains("on")) return; if (e.key === "Escape") close(); if (e.key === "ArrowRight") step(1); if (e.key === "ArrowLeft") step(-1); };
+let tx = 0; lb.addEventListener("touchstart", e => tx = e.touches[0].clientX, { passive: true });
+lb.addEventListener("touchend", e => { const d = e.changedTouches[0].clientX - tx; if (Math.abs(d) > 60) step(d < 0 ? 1 : -1); });
+</script>
+</body>
+</html>
